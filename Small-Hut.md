@@ -7,3 +7,5 @@
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201B.png" width="200" height="322" alt="Jungle Small Hut 1 Moss Stripped">
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201B%20Interior.png" width="400" height="322" alt="Jungle Small Hut 1 Moss Stripped Interior">
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201B%20Material.png" height="322" alt="Jungle Small Hut 1 Moss Stripped Interior">
+
+# Small Hut 1C HayBale Stripped logs
