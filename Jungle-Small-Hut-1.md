@@ -17,3 +17,13 @@
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201D.png" width="200" height="322" alt="Jungle Small Hut 1 Bamboo Leaves Stripped Logs">
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201D%20Interior.png" width="400" height="322" alt="Jungle Small Hut 1 Bamboo Leaves Stripped Logs Interior">
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201D%20Material.png" height="322" alt="Jungle Small Hut 1 Bamboo Leaves Stripped Logs Interior">
+
+# E Bamboo Moss Stripped logs
+<img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201E.png" width="200" height="322" alt="Jungle Small Hut 1 Bamboo Moss Stripped Logs">
+<img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201E%20Interior.png" width="400" height="322" alt="Jungle Small Hut 1 Bamboo Moss Stripped Logs Interior">
+<img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201E%20Material.png" height="322" alt="Jungle Small Hut 1 Bamboo Moss Stripped Logs Interior">
+
+# F Bamboo Haybale Stripped logs
+<img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201F.png" width="200" height="322" alt="Jungle Small Hut 1 Bamboo Haybale Stripped Logs">
+<img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201F%20Interior.png" width="400" height="322" alt="Jungle Small Hut 1 Bamboo Haybale Stripped Logs Interior">
+<img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201F%20Material.png" height="322" alt="Jungle Small Hut 1 Bamboo Haybale Stripped Logs Interior">
