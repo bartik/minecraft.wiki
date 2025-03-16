@@ -1,21 +1,12 @@
-Four component hut. Components can be combined programatically to create different huts (see below). On uneaven terrain the legs of the hut can be extended. As decoration vines and cocoa beans are used. Torches are used for light.
-1. Frame 
-* jungle logs
-* stripped jungle logs.
-2. Floor
-* jungle planks
-* bamboo planks
-3. Walls
-* stripped bamboo planks (yellow bed)
-* jungl leaves (lime bed)
-* moss block (green bed)
-* bamboo block (cyan bed)
-4. Interior
-* chest
-* crafting bench
-* stairs
-* pot with flower
-* fence with pressure plate
+Component hut. Components can be combined programatically to create different huts (see below). On uneaven terrain the legs of the hut can be extended. As decoration vines and cocoa beans are used. Torches are used for light.
+| Frame         | Floor+Roof    | Walls         | Bed      | Interior      |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Jungle logs  | jungle planks  | stripped bamboo planks | yellow | chest  |
+| Stripped Jungle logs  | stripped bamboo planks  | jungl leaves | lime | crafting bench  |
+|   |   | moss block | green | stairs  |
+|   |   | bamboo block | cyan | pot with flower  |
+|   |   |   |   | fence with pressure plate  |
+
 
 # A Leaves Stripped logs
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201A.png" width="200" height="322" alt="Jungle Small Hut 1 Leaves Stripped">
