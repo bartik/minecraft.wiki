@@ -43,12 +43,14 @@ Component hut. Components can be combined programatically to create different hu
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201F%20Interior.png" width="400" height="322" alt="Jungle Small Hut 1 Bamboo Haybale Stripped Logs Interior">
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201F%20Material.png" height="322" alt="Jungle Small Hut 1 Bamboo Haybale Stripped Logs Interior">
 
-# M Bamboo Stripped logs
+# M+O Bamboo, Bamboo, Jungle logs
+<img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201O.png" width="200" height="322" alt="Jungle Small Hut 1 Bamboo block Jungle Planks">
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201M.png" width="200" height="322" alt="Jungle Small Hut 1 Bamboo block Stripped Logs">
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201M%20Interior.png" width="400" height="322" alt="Jungle Small Hut 1 Bamboo block Stripped Logs Interior">
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201M%20Material.png" height="322" alt="Jungle Small Hut 1 Bamboo block Stripped Logs Interior">
 
-# N Bamboo Bamboo Stripped logs
-<img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201N.png" width="200" height="322" alt="Jungle Small Hut 1 Bamboo Bamboo block Stripped Logs">
+# N+P Bamboo, Stripped Bamboo, Jungle logs
+<img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201P.png" width="200" height="322" alt="Jungle Small Hut 1 Bamboo block Stripped Bamboo block">
+<img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201N.png" width="200" height="322" alt="Jungle Small Hut 1 Bamboo block Stripped Bamboo block">
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201N%20Interior.png" width="400" height="322" alt="Jungle Small Hut 1 Bamboo Bamboo block Stripped Logs Interior">
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201N%20Material.png" height="322" alt="Jungle Small Hut 1 Bamboo Bamboo block Stripped Logs Interior">
