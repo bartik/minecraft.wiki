@@ -47,7 +47,7 @@ Four component hut. Components can be combined programatically to create differe
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201F%20Interior.png" width="400" height="322" alt="Jungle Small Hut 1 Bamboo Haybale Stripped Logs Interior">
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201F%20Material.png" height="322" alt="Jungle Small Hut 1 Bamboo Haybale Stripped Logs Interior">
 
-# M Stripped Bamboo, Bamboo block Stripped logs
+# M Bamboo Bamboo block Stripped logs
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201M.png" width="200" height="322" alt="Jungle Small Hut 1 Bamboo Bamboo block Stripped Logs">
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201M%20Interior.png" width="400" height="322" alt="Jungle Small Hut 1 Bamboo Bamboo block Stripped Logs Interior">
 <img src="https://github.com/bartik/minecraft/blob/main/pictures/Jungle%20Small%20Hut%201M%20Material.png" height="322" alt="Jungle Small Hut 1 Bamboo Bamboo block Stripped Logs Interior">
