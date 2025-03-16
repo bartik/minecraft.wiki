@@ -1,1 +1,1 @@
-Welcome to the minecraft wiki!
+Jungle Small Hut 1
